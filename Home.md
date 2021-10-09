@@ -4,7 +4,8 @@ Welcome to the roll-it wiki!  Please feel free to edit and add examples!
 
 ## Mac
 
-1. Copy the right binary for your architecture to a directory in your PATH
+1. Copy the right binary for your architecture to a known directory, or to your
+   PATH if you want to call it without a directory.
 2. Run the commands below to add to you crontab:
 
 ```console
