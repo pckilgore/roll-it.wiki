@@ -1,4 +1,4 @@
-Welcome to the roll-it wiki!
+Welcome to the roll-it wiki!  Please feel free to edit and add examples!
 
 # Scheduling Examples
 
